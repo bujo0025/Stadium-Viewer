@@ -1,0 +1,312 @@
+/* --- Body & Layout --- */
+body {
+    font-family: "Rooster, Arial, sans-serif";
+    background-color: #000; 
+    color: #f7ef8a; 
+    margin: 0;
+    padding: 0;
+  }
+
+  @font-face {
+    font-family: "Rooster";
+    src: url("fonts/ROOSTER PERSONAL USE.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  header h1 {
+    font-family: "Rooster", Arial, sans-serif;
+    font-size: 4rem;
+  }
+  
+  
+  /* --- Header --- */
+  header {
+    background-color: #111; 
+    color: #f7ef8a;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  /* --- Main content layout --- */
+  .content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+  }
+  
+  /* --- Cards (list, stadium, preferences) --- */
+  .card {
+    background-color: #111;
+    border: 2px solid #f7ef8a; 
+    border-radius: 10px;
+    padding: 15px;
+    flex: 1 1 300px;
+    max-width: 400px;
+    box-shadow: 0 0 10px #f7ef8a;
+  }
+  
+  /* --- Headings inside cards --- */
+  .card h2 {
+    color: #f7ef8a;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  /* --- Team list --- */
+  #team-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  #team-list li {
+    background-color: #222;
+    color: #f7ef8a;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  #team-list li:hover {
+    background-color: #333;
+    transform: scale(1.02);
+  }
+  
+  /* --- Stadium display --- */
+  #stadium-name {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  #stadium-image {
+    width: 100%;
+    height: auto;
+    border: 3px solid #f7ef8a;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #f7ef8a;
+  }
+  
+  /* --- Preferences panel --- */
+  .preferences label {
+    display: block;
+    margin-bottom: 5px;
+    color: #f7ef8a;
+  }
+  
+  select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 2px solid #f7ef8a;
+    background-color: #222;
+    color: #f7ef8a;
+    font-size: 16px;
+  }
+  
+  select:focus {
+    outline: none;
+    border-color: #f7ef8a;
+  }
+  
+  /* --- Buttons --- */
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #222;
+    color: #f7ef8a;
+    border: 2px solid #f7ef8a;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  button:hover {
+    background-color: #333;
+    transform: scale(1.02);
+  }
+  
+  /* --- History Section --- */
+.history-section {
+    background-color: #111; 
+    border: 2px solid #f7ef8a;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #f7ef8a;
+    padding: 30px;
+    margin: 40px auto;
+    max-width: 1200px;
+    color: #f7ef8a;
+    line-height: 1.6;
+}
+
+.history-section h2 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #f7ef8a;
+    font-family: "Rooster", Arial, sans-serif;
+}
+
+.history-section p {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* --- Fullscreen Modal Styles --- */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 50px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.9);
+    transition: opacity 0.3s ease;
+  }
+  
+  .modal-content {
+    margin: auto;
+    display: block;
+    max-width: 90%;
+    max-height: 85vh;
+    border-radius: 10px;
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  
+  .modal.show .modal-content {
+    opacity: 1;
+    transform: scale(1);
+  }
+  
+  #modal-close {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: #f7ef8a;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  #modal-close:hover {
+    color: white;
+  }
+  
+  /* Navigation arrows */
+  .nav-arrow {
+    position: absolute;
+    top: 50%;
+    color: #f7ef8a;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.3s;
+    transform: translateY(-50%);
+    padding: 0 20px;
+  }
+  
+  #modal-prev {
+    left: 10px;
+  }
+  
+  #modal-next {
+    right: 10px;
+  }
+  
+  .nav-arrow:hover {
+    color: white;
+  }
+  
+  @media (max-width: 700px) {
+    .modal-content {
+      max-width: 100%;
+    }
+  }
+
+  /* --- Cream Theme for NL --- */
+body.cream-theme {
+    background-color: #f5f0e6; 
+    color: #000;
+  }
+  
+  body.cream-theme * {
+    color: #000 !important;
+  }
+  
+  /* Header & Footer */
+  body.cream-theme header,
+  body.cream-theme footer {
+    background-color: #e9dbc4;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Cards / Containers */
+  body.cream-theme .card,
+  body.cream-theme .history-section {
+    background-color: #fffaf2;
+    border: 2px solid #c7b89e;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Lists */
+  body.cream-theme #team-list li {
+    background-color: #efe6d6;
+    border: 1px solid #c7b89e;
+  }
+  
+  body.cream-theme #team-list li:hover {
+    background-color: #e4d7bc;
+  }
+  
+  /* Inputs & Buttons */
+  body.cream-theme select,
+  body.cream-theme button {
+    background-color: #efe6d6;
+    border: 2px solid #c7b89e;
+  }
+  
+  body.cream-theme button:hover {
+    background-color: #e4d7bc;
+  }
+  
+  /* Images / Stadiums */
+  body.cream-theme #stadium-image {
+    border-color: #c7b89e;
+    box-shadow: 0 0 10px #c7b89e;
+  }
+  
+  /* Modal Arrows & Close Button */
+  body.cream-theme .nav-arrow,
+  body.cream-theme #modal-close {
+    color: #f5f5f5 !important;
+  }
+  
+  body.cream-theme .nav-arrow:hover,
+  body.cream-theme #modal-close:hover {
+    color: #dcdcdc !important;
+  }
+
+  /* --- Footer --- */
+  footer {
+    background-color: #111;
+    color: #f7ef8a;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+  }
+  

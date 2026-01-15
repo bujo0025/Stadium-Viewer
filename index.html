@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>America's Pastime</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <header>
+    <h1>America's Pastime</h1>
+  </header>
+
+  <main class="content">
+    <!-- List Section -->
+    <section class="list-section card">
+      <h2>Teams</h2>
+      <ul id="team-list" class="list"></ul>
+    </section>
+
+    <!-- Stadium Display -->
+    <section class="stadium-display card">
+      <h2 id="stadium-name">Select a Team</h2>
+      <img id="stadium-image" src="" alt="Stadium" />
+    </section>
+
+    <!-- Preferences Panel -->
+    <aside class="preferences card">
+      <h2>Preferences</h2>
+      <div class="form-group">
+        <label for="league-select">Leagues:</label>
+        <select id="league-select">
+          <option value="AL">American League</option>
+          <option value="NL">National League</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="division-select">Divisions:</label>
+        <select id="division-select">
+          <option value="">Select Division</option>
+        </select>
+      </div>
+    </aside>
+    
+    <!-- Fullscreen Image Modal -->
+<div id="image-modal" class="modal">
+    <span id="modal-close">&times;</span>
+    <span id="modal-prev" class="nav-arrow">&#10094;</span>
+    <span id="modal-next" class="nav-arrow">&#10095;</span>
+    <img id="modal-img" class="modal-content" alt="Full-size image">
+  </div>
+  </main>
+
+  <!-- History Section -->
+  <section class="history-section">
+    <h2>The Timeless Beauty of Baseball</h2>
+    <p>
+      Baseball, often called America’s pastime, traces its roots back to the mid-19th century when communities gathered in open fields to play a simple game of bat and ball. Over time, it grew from a local pastime into a sport that symbolizes patience, strategy, and the poetry of motion. From sandlots to massive ballparks, baseball became more than a game... it became a tradition passed down through generations.
+    </p>
+    <p>
+      There is a quiet beauty in baseball that few other sports possess. Each pitch is a duel between minds, each at-bat a story of perseverance. The diamond glows under the lights, the crowd holds its breath in suspense, and for a few timeless seconds, everything feels suspended. A perfect yearning. Baseball teaches rhythm, reflection, and resilience.
+    </p>
+    <p>
+      The sport has seen legends whose names echo through time: Babe Ruth’s mighty swing, Jackie Robinson’s courage breaking the color barrier, Hank Aaron’s unshakable consistency, and Derek Jeter’s grace under pressure. Today, players like Aaron Judge and Mike Trout continue to redefine the game’s boundaries, blending athleticism and intelligence in new ways. Baseball’s heroes, old and new, remind us why we still stand for the seventh-inning stretch and why the crack of the bat never loses its magic.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 MLB Stadium Viewer | Designed by Davin A. Bujold</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
